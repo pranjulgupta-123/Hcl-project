@@ -26,8 +26,7 @@ Open `index.html` in a modern browser. This is a dependency-free static site: no
 
 Screenshots are saved in [`screenshots/`](screenshots/). Desktop captures use a 1440 × 1000 viewport; mobile captures use a 390 × 844 viewport.
 
-<details>
-<summary>View all 16 screenshots</summary>
+All 16 screenshots are embedded below.
 
 ### Homepage
 
@@ -74,8 +73,6 @@ Screenshots are saved in [`screenshots/`](screenshots/). Desktop captures use a 
 ![Player profile dialog](screenshots/15-player-profile.png)
 
 ![2024 final match summary dialog](screenshots/16-match-summary.png)
-
-</details>
 
 ## Project files
 
