@@ -8,6 +8,12 @@ BOUNDARY is a responsive, editorial-style IPL archive concept. Explore franchise
 
 Open `index.html` in a modern browser. This is a dependency-free static site: no install, build step, API key or server is required.
 
+## Packages
+
+There are no npm, Python or other installable project packages. The site uses browser-native HTML, CSS and JavaScript and does not include a `package.json` or package manager lockfile.
+
+The only external resources are the Google Fonts stylesheets (Playfair Display and DM Sans) and editorial photographs served by Unsplash. An internet connection is needed to load these assets; the site itself runs locally without them.
+
 ## Features
 
 - **Editorial homepage:** original BOUNDARY mark, stadium photography, season highlights and responsive navigation.
@@ -80,6 +86,13 @@ All 16 screenshots are embedded below.
 - `styles.css` — brand styling, responsive layouts and accessibility styles.
 - `app.js` — local archive data and interactive features.
 - `screenshots/` — screenshots embedded above.
+
+## Contributors
+
+- [@pranjulgupta-123](https://github.com/pranjulgupta-123) — project owner and maintainer.
+- **Copilot** — AI-assisted implementation and documentation.
+
+Contributions and improvements are welcome through GitHub issues and pull requests.
 
 ## Data scope and sources
 
